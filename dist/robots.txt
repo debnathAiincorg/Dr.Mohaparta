@@ -1,0 +1,5 @@
+# https://biswajitmohapatra.com/robots.txt
+# This site is not ready to be public and must not be indexed.
+# Set ALLOW_INDEXING=true at build time to open it up.
+User-agent: *
+Disallow: /

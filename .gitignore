@@ -3,14 +3,13 @@
 Thumbs.db
 desktop.ini
 
-# Editor folders
-.vscode/
-.idea/
-
 # Local export/scratch artifacts, if any get created again
 *.zip
 
-# Build output and dependencies
-dist/
-node_modules/
-.eleventy-cache/
+# Build output and dependencies are intentionally committed to this repo
+# (requested: push every file, skip nothing). Previously ignored:
+#   dist/
+#   node_modules/
+#   .eleventy-cache/
+#   .vscode/
+#   .idea/
